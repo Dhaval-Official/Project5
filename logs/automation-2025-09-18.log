@@ -1,0 +1,54 @@
+2025-09-18 16:14:31.666 [main] INFO  project5.testBase.Base3 - Clicking on Login
+2025-09-18 16:14:32.156 [main] INFO  project5.testBase.Base3 - Entering Login Details
+2025-09-18 16:14:33.394 [main] INFO  project5.testBase.Base3 - Verifying Logged In in Account Page
+2025-09-18 16:14:33.855 [main] INFO  project5.testBase.Base3 - Logged Out
+2025-09-18 16:14:36.593 [main] INFO  project5.testBase.Base3 - ****Starting Registration Test****
+2025-09-18 16:14:36.594 [main] INFO  project5.testBase.Base3 - ****Clicking my account Test****
+2025-09-18 16:14:36.831 [main] INFO  project5.testBase.Base3 - ****Clicking register link Test****
+2025-09-18 16:14:37.282 [main] INFO  project5.testBase.Base3 - ****Entering Registraton Details Test****
+2025-09-18 16:14:39.204 [main] INFO  project5.testBase.Base3 - ****Verify Account Created Test****
+2025-09-18 16:54:23.042 [main] INFO  project5.testBase.Base3 - Clicking on Login
+2025-09-18 16:54:24.068 [main] INFO  project5.testBase.Base3 - Entering Login Details
+2025-09-18 16:54:25.446 [main] INFO  project5.testBase.Base3 - Verifying Logged In in Account Page
+2025-09-18 16:54:25.888 [main] INFO  project5.testBase.Base3 - Logged Out
+2025-09-18 16:54:28.278 [main] INFO  project5.testBase.Base3 - ****Starting Registration Test****
+2025-09-18 16:54:28.280 [main] INFO  project5.testBase.Base3 - ****Clicking my account Test****
+2025-09-18 16:54:28.689 [main] INFO  project5.testBase.Base3 - ****Clicking register link Test****
+2025-09-18 16:54:29.187 [main] INFO  project5.testBase.Base3 - ****Entering Registraton Details Test****
+2025-09-18 16:54:31.120 [main] INFO  project5.testBase.Base3 - ****Verify Account Created Test****
+2025-09-18 16:55:48.261 [main] INFO  project5.testBase.Base3 - Clicking on Login
+2025-09-18 16:55:49.149 [main] INFO  project5.testBase.Base3 - Entering Login Details
+2025-09-18 16:55:50.587 [main] INFO  project5.testBase.Base3 - Verifying Logged In in Account Page
+2025-09-18 16:55:51.034 [main] INFO  project5.testBase.Base3 - Logged Out
+2025-09-18 16:55:53.982 [main] INFO  project5.testBase.Base3 - ****Starting Registration Test****
+2025-09-18 16:55:53.983 [main] INFO  project5.testBase.Base3 - ****Clicking my account Test****
+2025-09-18 16:55:54.462 [main] INFO  project5.testBase.Base3 - ****Clicking register link Test****
+2025-09-18 16:55:55.056 [main] INFO  project5.testBase.Base3 - ****Entering Registraton Details Test****
+2025-09-18 16:55:57.345 [main] INFO  project5.testBase.Base3 - ****Verify Account Created Test****
+2025-09-18 17:11:48.718 [main] INFO  project5.testBase.Base3 - Clicking on Login
+2025-09-18 17:11:49.223 [main] INFO  project5.testBase.Base3 - Entering Login Details
+2025-09-18 17:11:49.510 [main] INFO  project5.testBase.Base3 - Verifying Logged In in Account Page
+2025-09-18 17:11:50.933 [main] INFO  project5.testBase.Base3 - Logged Out
+2025-09-18 17:11:53.141 [main] INFO  project5.testBase.Base3 - ****Starting Registration Test****
+2025-09-18 17:11:53.142 [main] INFO  project5.testBase.Base3 - ****Clicking my account Test****
+2025-09-18 17:11:53.651 [main] INFO  project5.testBase.Base3 - ****Clicking register link Test****
+2025-09-18 17:11:54.260 [main] INFO  project5.testBase.Base3 - ****Entering Registraton Details Test****
+2025-09-18 17:11:57.703 [main] INFO  project5.testBase.Base3 - ****Verify Account Created Test****
+2025-09-18 17:20:07.176 [main] INFO  project5.testBase.Base3 - Clicking on Login
+2025-09-18 17:20:08.271 [main] INFO  project5.testBase.Base3 - Entering Login Details
+2025-09-18 17:20:09.838 [main] INFO  project5.testBase.Base3 - Verifying Logged In in Account Page
+2025-09-18 17:20:10.576 [main] INFO  project5.testBase.Base3 - Logged Out
+2025-09-18 17:20:13.901 [main] INFO  project5.testBase.Base3 - ****Starting Registration Test****
+2025-09-18 17:20:13.902 [main] INFO  project5.testBase.Base3 - ****Clicking my account Test****
+2025-09-18 17:20:14.440 [main] INFO  project5.testBase.Base3 - ****Clicking register link Test****
+2025-09-18 17:20:14.947 [main] INFO  project5.testBase.Base3 - ****Entering Registraton Details Test****
+2025-09-18 17:20:17.469 [main] INFO  project5.testBase.Base3 - ****Verify Account Created Test****
+2025-09-18 17:23:25.246 [main] INFO  project5.testBase.Base3 - Clicking on Login
+2025-09-18 17:23:26.045 [main] INFO  project5.testBase.Base3 - Entering Login Details
+2025-09-18 17:23:27.279 [main] INFO  project5.testBase.Base3 - Verifying Logged In in Account Page
+2025-09-18 17:23:27.773 [main] INFO  project5.testBase.Base3 - Logged Out
+2025-09-18 17:23:31.085 [main] INFO  project5.testBase.Base3 - ****Starting Registration Test****
+2025-09-18 17:23:31.087 [main] INFO  project5.testBase.Base3 - ****Clicking my account Test****
+2025-09-18 17:23:31.559 [main] INFO  project5.testBase.Base3 - ****Clicking register link Test****
+2025-09-18 17:23:32.059 [main] INFO  project5.testBase.Base3 - ****Entering Registraton Details Test****
+2025-09-18 17:23:34.261 [main] INFO  project5.testBase.Base3 - ****Verify Account Created Test****

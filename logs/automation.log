@@ -1,0 +1,9 @@
+2025-09-20 11:02:46.636 [main] INFO  project5.testBase.Base3 - Clicking on Login
+2025-09-20 11:02:47.170 [main] INFO  project5.testBase.Base3 - Entering Login Details
+2025-09-20 11:02:48.109 [main] INFO  project5.testBase.Base3 - Verifying Logged In in Account Page
+2025-09-20 11:02:48.426 [main] INFO  project5.testBase.Base3 - Logged Out
+2025-09-20 11:02:49.919 [main] INFO  project5.testBase.Base3 - ****Starting Registration Test****
+2025-09-20 11:02:49.920 [main] INFO  project5.testBase.Base3 - ****Clicking my account Test****
+2025-09-20 11:02:50.129 [main] INFO  project5.testBase.Base3 - ****Clicking register link Test****
+2025-09-20 11:02:50.547 [main] INFO  project5.testBase.Base3 - ****Entering Registraton Details Test****
+2025-09-20 11:02:51.828 [main] INFO  project5.testBase.Base3 - ****Verify Account Created Test****

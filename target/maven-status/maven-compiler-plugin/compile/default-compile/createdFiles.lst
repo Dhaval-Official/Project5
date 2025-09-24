@@ -1,0 +1,5 @@
+pageObjects/RegistrationPage.class
+pageObjects/LoginPage.class
+pageObjects/HomePage.class
+pageObjects/BaseComponent.class
+pageObjects/MyAccountPage.class
